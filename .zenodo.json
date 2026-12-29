@@ -1,0 +1,54 @@
+{
+  "title": "Binary MBR codes with one bit per helper. Length bounds and symmetry at nine nodes",
+  "version": "1.0.0",
+  "upload_type": "publication",
+  "publication_type": "preprint",
+  "creators": [
+    {
+      "name": "Kim, Kangsu",
+      "affiliation": "KΛRMA Research",
+      "orcid": "0009-0003-3133-8151"
+    }
+  ],
+  "publication_date": "2026-12-29",
+  "description": "An anchor projection gives a length bound for binary linear minimum-bandwidth regenerating codes with one bit per helper. An eight-node construction and finite symmetry exclusions at nine nodes are accompanied by integer checks and Lean proofs of selected statements.",
+  "keywords": [
+    "regenerating codes",
+    "partial spreads",
+    "exact repair",
+    "finite geometry"
+  ],
+  "related_identifiers": [
+    {
+      "identifier": "10.1007/BF01215286",
+      "scheme": "doi",
+      "relation": "cites"
+    },
+    {
+      "identifier": "arXiv:1611.06328",
+      "scheme": "arxiv",
+      "relation": "cites"
+    },
+    {
+      "identifier": "10.1109/ALLERTON.2009.5394538",
+      "scheme": "doi",
+      "relation": "cites"
+    },
+    {
+      "identifier": "arXiv:1309.3752",
+      "scheme": "arxiv",
+      "relation": "cites"
+    },
+    {
+      "identifier": "arXiv:1601.08190",
+      "scheme": "arxiv",
+      "relation": "cites"
+    },
+    {
+      "identifier": "arXiv:2612.41270",
+      "scheme": "arxiv",
+      "relation": "cites"
+    }
+  ],
+  "license": "MIT"
+}

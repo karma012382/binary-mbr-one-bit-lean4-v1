@@ -33,7 +33,7 @@ Use Lean 4.35.0 with `leanchecker`, `leanexport` and `nanoda_bin` in its toolcha
 python -I -B -X utf8 check_lean.py
 ~~~
 
-The script compiles three modules in a temporary directory and inspects 46 named declarations. It replays the export and runs the independent checker with an empty list of permitted axioms. The development contains 19 theorems on edge tests and explicit codes and seven arithmetic theorems. The length implication is conditional on the geometric counting hypotheses (grade C). See Appendix C for the precise scope.
+The script compiles three modules in a temporary directory and inspects 46 named declarations. It replays the export and runs the independent checker with an empty list of permitted axioms. The development contains 19 theorems on edge tests and explicit codes and seven arithmetic theorems. The length implication is conditional on the geometric counting hypotheses. See Appendix C for the precise scope.
 
 ## Rebuild and verify the files
 

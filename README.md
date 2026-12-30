@@ -45,3 +45,7 @@ sha256sum -c SHA256SUMS.txt
 ~~~
 
 Create the directory `out` before running pdfLaTeX. The [release notes](RELEASE_NOTES.md) summarize the scope.
+
+## Contact
+
+If you build on these results, please cite this release and let us know: https://thebenchmarque.com/karma-research#krForm

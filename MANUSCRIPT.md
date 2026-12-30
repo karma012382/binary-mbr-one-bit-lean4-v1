@@ -3,7 +3,7 @@
 
 Kangsu Kim · KΛRMA Research · ORCID [0009-0003-3133-8151](https://orcid.org/0009-0003-3133-8151) · [KARMA082@proton.me](mailto:KARMA082@proton.me)
 
-Version 1.0.0 | 29 December 2026
+Version 1.0.1 | 30 December 2026
 
 **Abstract.** We study linear minimum-bandwidth regenerating codes over the binary field with all surviving nodes helping. With $c=n-k$, every choice of $c-2$ vertices yields a partial spread. This gives $n\le 2^{c-1}+c-1$ for $c\ge4$. At $c=4$ we construct an eight-node code on the projective line over $\mathbb F_7$. Its triangle spans prevent extension even if the new node breaks symmetry. We also exclude specified permutation actions at nine nodes.
 
@@ -188,7 +188,7 @@ tuples. No division by a stabilizer order is needed. A nonzero translation has c
 
 ## Appendix C  Scope of verification
 
-The independent integer program `verify.py` constructs the columns from the seeds, checks the matrices, reconstructs the star, and performs both group counts and the finite searches. Its negative control toggles one bit of a check column before testing the clique ranks, parity equations and printed list.
+The integer program `verify.py` constructs the columns from the seeds, checks the matrices, reconstructs the star, and performs both group counts and the finite searches. Its negative control toggles one bit of a check column before testing the clique ranks, parity equations and printed list.
 
 Run the checks from the package directory in PowerShell or a POSIX shell.
 
@@ -200,7 +200,7 @@ python -I -B -X utf8 check_lean.py
 
 The Lean files use only the implicit prelude and local definitions. `BinaryMBRModel` defines syndrome tests by subset recursion on lists. The six-bit representation pads shorter columns by zeros. `BinaryMBRCode` contains 19 theorems. These include soundness of the tests, the two finite decoding statements, equality of shared edge bits, the displayed generator checks and the obstruction for every nonzero new column. The theorem `cannotExtend` permits arbitrary values for both remaining new edges.
 
-`BinaryMBRCountC` contains seven arithmetic theorems. The general length implication has grade C, meaning conditional formalization. It assumes the size and packing identities and the hyperplane parity implication in the one-hole case. The passage from linear repair to those hypotheses is proved in Sections 1 and 2. The group classifications and completeness of the finite enumerations use the arguments in Sections 4 and 5 and Appendix B. They lie outside the Lean statements.
+`BinaryMBRCountC` contains seven arithmetic theorems. The general length implication is formalized conditionally. It assumes the size and packing identities and the hyperplane parity implication in the one-hole case. The passage from linear repair to those hypotheses is proved in Sections 1 and 2. The group classifications and completeness of the finite enumerations use the arguments in Sections 4 and 5 and Appendix B. They lie outside the Lean statements.
 
 ## References
 
@@ -215,7 +215,5 @@ The Lean files use only the implicit prelude and local definitions. `BinaryMBRMo
 [5] M. N. Krishnan and P. V. Kumar. On MBR codes with replication. arXiv:[1601.08190](https://arxiv.org/abs/1601.08190) (2016).
 
 [6] C. Tian. Exact storage-repair-bandwidth tradeoff for linear exact-repair regenerating codes. arXiv:[2612.41270](https://arxiv.org/abs/2612.41270) (2026), Theorem 1.
-
-**Literature search.** On 29 December 2026 we checked arXiv, GitHub repositories and open pull requests, Zenodo and web indexes for binary MBR codes, repair by transfer and field-size bounds.
 
 **AI Disclosure.** Large language models (Claude Opus, Gemini, and GPT/Codex) were used in proof search, exact-integer verification, Lean 4 formalization, and drafting. KΛRMA Research directed the research, set the verification standards, reviewed all results, and takes full responsibility for the content.

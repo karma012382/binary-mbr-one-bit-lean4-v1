@@ -22,13 +22,13 @@
 \pagestyle{fancy}\fancyhf{}
 \fancyhead[L]{\small\sffamily\color{ink} BINARY MBR CODES}
 \fancyhead[R]{\small\sffamily\color{accent} FINITE GEOMETRY \quad / \quad EXACT REPAIR}
-\fancyfoot[L]{\small\sffamily\color{ink}Kangsu Kim \quad / \quad K$\Lambda$RMA Research \quad / \quad 1.0.0}
+\fancyfoot[L]{\small\sffamily\color{ink}Kangsu Kim \quad / \quad K$\Lambda$RMA Research \quad / \quad 1.0.1}
 \fancyfoot[R]{\small\sffamily\color{ink}\thepage}
 \renewcommand{\headrulewidth}{0.35pt}
 \newcommand{\sect}[1]{\par{\Large\sffamily\bfseries\color{ink}#1\par}\vspace{3pt}}
 \begin{document}
 {\LARGE\sffamily\bfseries\color{ink}Binary MBR codes with one bit per helper\par}
-{\large\sffamily\color{accent}Length bounds and symmetry at nine nodes\par}\smallskip {\footnotesize\sffamily\color{ink}{\normalsize\rmfamily Kangsu Kim}\,\textperiodcentered\,KΛRMA Research\,\textperiodcentered\,ORCID 0009-0003-3133-8151\,\textperiodcentered\,KARMA082@proton.me\hfill\mbox{29 December 2026}}\par
+{\large\sffamily\color{accent}Length bounds and symmetry at nine nodes\par}\smallskip {\footnotesize\sffamily\color{ink}{\normalsize\rmfamily Kangsu Kim}\,\textperiodcentered\,KΛRMA Research\,\textperiodcentered\,ORCID 0009-0003-3133-8151\,\textperiodcentered\,KARMA082@proton.me\hfill\mbox{30 December 2026}}\par
 
 {\small\textbf{Abstract.} We study linear minimum-bandwidth regenerating codes over the binary field with all surviving nodes helping. With $c=n-k$, every choice of $c-2$ vertices yields a partial spread. This gives $n\le 2^{c-1}+c-1$ for $c\ge4$. At $c=4$ we construct an eight-node code on the projective line over $\mathbb F_7$. Its triangle spans prevent extension even if the new node breaks symmetry. We also exclude specified permutation actions at nine nodes.\par}\medskip
 
@@ -228,7 +228,7 @@ tuples. No division by a stabilizer order is needed. A nonzero translation has c
 \newpage
 \sect{Appendix C\quad Scope of verification}
 
-The independent integer program \texttt{verify.py} constructs the columns from the seeds, checks the matrices, reconstructs the star, and performs both group counts and the finite searches. Its negative control toggles one bit of a check column before testing the clique ranks, parity equations and printed list.
+The integer program \texttt{verify.py} constructs the columns from the seeds, checks the matrices, reconstructs the star, and performs both group counts and the finite searches. Its negative control toggles one bit of a check column before testing the clique ranks, parity equations and printed list.
 
 Run the checks from the package directory in PowerShell or a POSIX shell.
 
@@ -242,7 +242,7 @@ python -I -B -X utf8 check_lean.py
 
 The Lean files use only the implicit prelude and local definitions. \texttt{BinaryMBRModel} defines syndrome tests by subset recursion on lists. The six-bit representation pads shorter columns by zeros. \texttt{BinaryMBRCode} contains 19 theorems. These include soundness of the tests, the two finite decoding statements, equality of shared edge bits, the displayed generator checks and the obstruction for every nonzero new column. The theorem \texttt{cannotExtend} permits arbitrary values for both remaining new edges.
 
-\texttt{BinaryMBRCountC} contains seven arithmetic theorems. The general length implication has grade C, meaning conditional formalization. It assumes the size and packing identities and the hyperplane parity implication in the one-hole case. The passage from linear repair to those hypotheses is proved in Sections 1 and 2. The group classifications and completeness of the finite enumerations use the arguments in Sections 4 and 5 and Appendix B. They lie outside the Lean statements.
+\texttt{BinaryMBRCountC} contains seven arithmetic theorems. The general length implication is formalized conditionally. It assumes the size and packing identities and the hyperplane parity implication in the one-hole case. The passage from linear repair to those hypotheses is proved in Sections 1 and 2. The group classifications and completeness of the finite enumerations use the arguments in Sections 4 and 5 and Appendix B. They lie outside the Lean statements.
 
 \medskip\small \sect{References}
 
@@ -257,8 +257,6 @@ The Lean files use only the implicit prelude and local definitions. \texttt{Bina
 [5] M. N. Krishnan and P. V. Kumar. On MBR codes with replication. arXiv:1601.08190 (2016).
 
 [6] C. Tian. Exact storage-repair-bandwidth tradeoff for linear exact-repair regenerating codes. arXiv:2612.41270 (2026), Theorem 1.
-
-{\bfseries\color{accent}Literature search.} On 29 December 2026 we checked arXiv, GitHub repositories and open pull requests, Zenodo and web indexes for binary MBR codes, repair by transfer and field-size bounds.
 
 {\bfseries\color{accent}AI Disclosure.} Large language models (Claude Opus, Gemini, and GPT/Codex) were used in proof search, exact-integer verification, Lean 4 formalization, and drafting. KΛRMA Research directed the research, set the verification standards, reviewed all results, and takes full responsibility for the content.
 \end{document}

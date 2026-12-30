@@ -8,8 +8,8 @@ authors:
     affiliation: "KΛRMA Research"
     orcid: "https://orcid.org/0009-0003-3133-8151"
     email: "KARMA082@proton.me"
-version: 1.0.0
-date-released: '2026-12-29'
+version: 1.0.1
+date-released: '2026-12-30'
 license: MIT
 abstract: 'An anchor projection gives a length bound for binary linear minimum-bandwidth regenerating codes with one bit per helper. An eight-node construction and finite symmetry exclusions at nine nodes are accompanied by integer checks and Lean proofs of selected statements.
 

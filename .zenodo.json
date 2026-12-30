@@ -1,6 +1,6 @@
 {
   "title": "Binary MBR codes with one bit per helper. Length bounds and symmetry at nine nodes",
-  "version": "1.0.0",
+  "version": "1.0.1",
   "upload_type": "publication",
   "publication_type": "preprint",
   "creators": [
@@ -10,7 +10,7 @@
       "orcid": "0009-0003-3133-8151"
     }
   ],
-  "publication_date": "2026-12-29",
+  "publication_date": "2026-12-30",
   "description": "An anchor projection gives a length bound for binary linear minimum-bandwidth regenerating codes with one bit per helper. An eight-node construction and finite symmetry exclusions at nine nodes are accompanied by integer checks and Lean proofs of selected statements.",
   "keywords": [
     "regenerating codes",

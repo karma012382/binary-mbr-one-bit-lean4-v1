@@ -2,7 +2,7 @@
 
 Kangsu Kim · KΛRMA Research · ORCID [0009-0003-3133-8151](https://orcid.org/0009-0003-3133-8151) · [KARMA082@proton.me](mailto:KARMA082@proton.me)
 
-Version 1.0.0 | 29 December 2026
+Version 1.0.1 | 30 December 2026
 
 Read the [paper](MANUSCRIPT.pdf) or its [Markdown edition](MANUSCRIPT.md). The [LaTeX source](MANUSCRIPT.tex) includes the appendices.
 
@@ -33,7 +33,7 @@ Use Lean 4.35.0 with `leanchecker`, `leanexport` and `nanoda_bin` in its toolcha
 python -I -B -X utf8 check_lean.py
 ~~~
 
-The script compiles three modules in a temporary directory and inspects 46 named declarations. It replays the export and runs the independent checker with an empty list of permitted axioms. The development contains 19 theorems on edge tests and explicit codes and seven arithmetic theorems. The length implication is conditional on the geometric counting hypotheses. See Appendix C for the precise scope.
+The script compiles three modules in a temporary directory and inspects 46 named declarations. It replays the export and runs the checker nanoda with an empty list of permitted axioms. The development contains 19 theorems on edge tests and explicit codes and seven arithmetic theorems. The length implication is conditional on the geometric counting hypotheses. See Appendix C for the precise scope.
 
 ## Rebuild and verify the files
 
@@ -44,4 +44,4 @@ pdflatex -halt-on-error -output-directory=out MANUSCRIPT.tex
 sha256sum -c SHA256SUMS.txt
 ~~~
 
-Create the directory `out` before running pdfLaTeX. The [release notes](RELEASE_NOTES_EXTERNAL.md) summarize the scope.
+Create the directory `out` before running pdfLaTeX. The [release notes](RELEASE_NOTES.md) summarize the scope.
